@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shobana Christy's Portfolio Page</title>
+    <link rel="stylesheet"type="text/css"href="index.css">
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <h2>
+            Shobana learns tech - From homemaker to Aspiring Web Developer
+        </h2>
+        <nav>
+            <ul>
+                <li><a href="#aboutme">About me</a></li>
+                <li><a href="#skillset">Skills list</a></li>
+                <li><a href="#contactme">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id ="aboutme">
+    <p id="aboutme"></p>
+        <h3>About Me</h3>
+        <img src="my_profile_pic.png" alt="Shobana's Profile" class="profile-pic" title="Shobana's Profile">
+        <p style="font-style: italic;" class= "aboutme">I'm a homemaker and a motivated self-learner transitioning into tech, with growing foundation in JavaScript, Node.js, and Git. I love turning ambiguity into clarity through analogies.</p>
+    </section>
+    <section id="skillset">
+        <h3> Skills list </h3>
+        <ul>
+            <li><strong>JavaScript & Node.js</strong> - <span class="skill-set">Beginner level</span></li>
+            <li><strong>Git & Version control</strong> - <span class="skill-set">Entry-level Proficiency</span></li>
+            <li><strong>Defensive Programming & Input Validation</strong> - <span class="skill-set">Learning phase</span></li>
+        </ul>
+        <p>Currently building foundational skills in JavaScript, Node.js through LaunchCode, W3 Schools and hands on coding practice.</p>
+    </section>
+    <section id="contactme">
+        <h3>Contact</h3>
+        <form action="/contact" method="POST">
+            <table class="table1">
+                <tr>
+                    <td><label for="contact-name">Sender Name</label></td>
+                    <td><input type="text" id="contact-name" name="name" placeholder="Enter Sender name"></td>
+                </tr>
+                <tr>
+                    <td><label for="address-line1">Sender Address line1</label></td>
+                    <td><input type="text" id="address-line1" name="address-line1" placeholder="Enter address line1"></td>
+                </tr>
+                <tr>
+                    <td><label for="address-line2">Sender Address line2</label></td>
+                    <td><input type="text" id="address-line2" name="address-line2"  placeholder="Enter address line2"></td>
+                </tr>
+                <tr>
+                    <td><label for="address-city">City</label></td>
+                    <td><input type="text" id="address-city" name="address-city" placeholder="Enter city"></td>
+                </tr>
+                <tr>
+                    <td><label for="address-state">State</label></td>
+                    <td><input type="text" id="address-state" name="address-state" placeholder="Enter State"></td>
+                </tr>
+                <tr>
+                    <td><label for="address-zipcode">Zip code</label></td>
+                    <td><input type="text" id="address-zipcode" name="address-zipcode" placeholder="Enter zipcode"></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email</label></td>
+                    <td><input type="email" id="email" name="email" placeholder="Enter email"></td>
+                </tr>
+                <tr>
+                    <td><label for="phone-number">Phone number</label></td>
+                    <td><input type="text" id="phone-number" name="phone-number" placeholder="Enter phone number"></td>
+                </tr>
+                <tr>
+                    <td><label for="message">Message</label></td>
+                    <td>
+                        <textarea cols="21" rows="5" placeholder="Enter message here"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td><button type="submit" class="submit-button">Submit</button></td>
+                </tr>
+            </table>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2025 Shobana Christy</p>
+    </footer>
+</body>
+
+</html>

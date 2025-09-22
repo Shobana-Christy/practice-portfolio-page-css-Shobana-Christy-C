@@ -1,0 +1,55 @@
+h2{
+    color:navy;
+}
+
+body{
+    background-color:aliceblue;
+}
+
+.profile-pic {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border: 2px solid #ccc;
+}
+
+.aboutme{
+    font-style:normal;
+    color:black;
+
+}
+
+#aboutme{
+    font:normal;
+}
+
+.skill-set{
+    color: blue;
+}
+
+.table1{
+    background-color:lavender;
+}
+.table1 tbody tr td {
+    padding-top: 10px;
+}
+.table1 tbody tr td:nth-child(2) {
+    padding-left: 25px;
+}
+
+textarea{
+    background-color:white;
+}
+
+button{
+    color:black;
+    background-color:white;
+}
+.submit-button:hover{
+    background-color: gray;
+    color: white;
+}
+input[type=text]:focus, input[type=email]:focus, textarea:focus{
+    background-color:khaki;
+
+}
